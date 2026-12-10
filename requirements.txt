@@ -1,8 +1,10 @@
 streamlit
 pandas
 numpy
+matplotlib
 scipy
 statsmodels
 scikit-learn
-matplotlib
+requests
 biopython
+
